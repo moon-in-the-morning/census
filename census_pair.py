@@ -8,6 +8,12 @@ Sources:
   - Race:             U.S. Census Bureau, 2020 Census / recent ACS estimates
   - Hispanic origin:  U.S. Census Bureau ACS (ethnicity is asked separately
                       from race on the census)
+
+Motivating studies (see README.md for their findings, a disclaimer on
+Python's pseudorandom generation, and how this simulation differs from them):
+  - Lewontin (1972), "The Apportionment of Human Diversity"
+  - Meyer & McIntosh's Diversity Index (USA TODAY 1991; adopted by the
+    U.S. Census Bureau, which reported 61.1% for the 2020 Census)
 """
 
 import random
